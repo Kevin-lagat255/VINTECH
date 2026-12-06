@@ -79,7 +79,7 @@ test("opted-in link warnings delete a member link and request removal at warning
           }
         },
         text: "Please visit https://example.com/" + index,
-        config: { ownerNumbers: ["2349060715145"] },
+        config: { ownerNumbers: ["254729780404"] },
         moderation: store
       });
       assert.equal(handled, true);
@@ -116,7 +116,7 @@ test("link moderation ignores messages from admins, the owner and non-group chat
     const common = {
       sock,
       text: "https://example.com",
-      config: { ownerNumbers: ["2349060715145"] },
+      config: { ownerNumbers: ["254729780404"] },
       moderation: store
     };
 
@@ -126,11 +126,11 @@ test("link moderation ignores messages from admins, the owner and non-group chat
     }), false);
     assert.equal(await handleGroupLinkMessage({
       ...common,
-      msg: { key: { remoteJid: groupJid, participant: "2349060715145@s.whatsapp.net", fromMe: false } }
+      msg: { key: { remoteJid: groupJid, participant: "254729780404@s.whatsapp.net", fromMe: false } }
     }), false);
     assert.equal(await handleGroupLinkMessage({
       ...common,
-      msg: { key: { remoteJid: "2348000000001@s.whatsapp.net", fromMe: false } }
+      msg: { key: { remoteJid: "254729780404@s.whatsapp.net", fromMe: false } }
     }), false);
     assert.equal(sends, 0);
   } finally {

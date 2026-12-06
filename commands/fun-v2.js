@@ -7,7 +7,7 @@ import {
 
 const HEADERS = {
   accept: "application/json, text/plain, */*",
-  "user-agent": "FEI-XMD-Fun/2.0 (+https://github.com/Benfeitech/FEI-XMD)"
+  "user-agent": "VINTECH-Fun/2.0"
 };
 const TIMEOUT_MS = 15000;
 

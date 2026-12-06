@@ -33,19 +33,19 @@ const commands = [
     name: "menu",
     aliases: ["helpme"],
     category: "General",
-    description: "Show the branded FEI XMD menu and available command sections.",
+    description: "Show the VINTECH menu and available command sections.",
     run: async ctx => {
       const menu = buildMenu({ commands: ctx.commands, config: ctx.config, theme: ctx.theme });
       if (ctx.config.imageUrl) {
         try {
           await ctx.send({
             image: { url: ctx.config.imageUrl },
-            caption: "🤖 *FEI XMD — WhatsApp Bot by Benfei Tech*\n" +
-              "Official pairing portal: " + ctx.config.botUrl + "\n" +
-              "⚡ Powered by Benfei Tech"
+            caption: "🤖 *" + ctx.config.name + " — WhatsApp Bot*\n" +
+              (ctx.config.botUrl ? "Website: " + ctx.config.botUrl + "\n" : "") +
+              "⚡ Owned by " + ctx.config.ownerName
           });
         } catch (error) {
-          console.warn("FEI XMD menu artwork could not be sent; using the text menu:", error?.message || error);
+          console.warn(ctx.config.name + " menu artwork could not be sent; using the text menu:", error?.message || error);
         }
       }
       await ctx.reply(menu);
@@ -61,13 +61,13 @@ const commands = [
         .slice()
         .sort((a, b) => a.name.localeCompare(b.name))
         .map(command => ctx.config.prefix + command.name + (command.description ? " — " + command.description : ""));
-      const header = "📚 FEI XMD HELP\n" + rows.length + " registered commands\n\n";
+      const header = "📚 " + ctx.config.name + " HELP\n" + rows.length + " registered commands\n\n";
       const chunks = [];
       let current = header;
       for (const row of rows) {
         if (current.length + row.length + 1 > 3300) {
           chunks.push(current.trimEnd());
-          current = "📚 FEI XMD HELP (continued)\n\n";
+          current = "📚 " + ctx.config.name + " HELP (continued)\n\n";
         }
         current += row + "\n";
       }
@@ -83,7 +83,7 @@ const commands = [
       const timestamp = messageTimestampMs(ctx.msg);
       const responseMs = timestamp === null ? null : Math.max(0, Date.now() - timestamp);
       await ctx.reply([
-        "╭━━〔 🏓 FEI XMD · PONG 〕━━┈⊷",
+        "╭━━〔 🏓 " + ctx.config.name + " · PONG 〕━━┈⊷",
         "┃ ✦ Status: " + (ctx.connectionOpen ? "Online 🟢" : "Connecting 🟡"),
         "┃ ✦ Response: " + (responseMs === null ? "Unavailable" : responseMs + " ms"),
         "┃ ✦ Uptime: " + formatDuration(process.uptime()),
@@ -109,7 +109,7 @@ const commands = [
   {
     name: "owner",
     category: "General",
-    description: "Show Benfei Tech owner details.",
+    description: "Show VINTECH owner details.",
     run: async ctx => {
       const number = ownerNumber(ctx.config);
       await ctx.reply(
@@ -121,48 +121,50 @@ const commands = [
   {
     name: "support",
     category: "General",
-    description: "Show support guidance for FEI XMD.",
+    description: "Show support guidance for VINTECH.",
     run: async ctx => {
       await ctx.reply(
         "🛟 " + ctx.config.name + " Support\nFor setup help or bug reports, contact " +
-        ctx.config.ownerName + ".\n\nGitHub: https://github.com/Benfeitech/FEI-XMD"
+        ctx.config.ownerName + "." +
+        (ctx.config.ownerEmail ? "\n✉️ " + ctx.config.ownerEmail : "") +
+        (ctx.config.ownerNumber ? "\n📱 +" + ctx.config.ownerNumber : "")
       );
     }
   },
   {
     name: "time",
     category: "General",
-    description: "Show the current server time in Nigeria.",
+    description: "Show the current time in Kenya.",
     run: async ctx => {
-      const value = new Intl.DateTimeFormat("en-NG", {
-        timeZone: "Africa/Lagos",
+      const value = new Intl.DateTimeFormat("en-KE", {
+        timeZone: ctx.config.timezone,
         hour: "2-digit",
         minute: "2-digit",
         second: "2-digit",
         hour12: true
       }).format(new Date());
-      await ctx.reply("🕒 Nigeria time: " + value);
+      await ctx.reply("🕒 Kenya time: " + value);
     }
   },
   {
     name: "date",
     category: "General",
-    description: "Show the current date in Nigeria.",
+    description: "Show the current date in Kenya.",
     run: async ctx => {
-      const value = new Intl.DateTimeFormat("en-NG", {
-        timeZone: "Africa/Lagos",
+      const value = new Intl.DateTimeFormat("en-KE", {
+        timeZone: ctx.config.timezone,
         weekday: "long",
         day: "2-digit",
         month: "long",
         year: "numeric"
       }).format(new Date());
-      await ctx.reply("📅 Date in Nigeria: " + value);
+      await ctx.reply("📅 Date in Kenya: " + value);
     }
   },
   {
     name: "version",
     category: "General",
-    description: "Show FEI XMD version and connection status.",
+    description: "Show VINTECH version and connection status.",
     run: async ctx => {
       await ctx.reply(
         "🤖 " + ctx.config.name + " v" + ctx.config.version +

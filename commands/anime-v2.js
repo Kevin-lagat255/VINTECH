@@ -8,7 +8,7 @@ import {
 const ANILIST = "https://graphql.anilist.co";
 const NEKOS_ROOT = "https://nekos.best/api/v2";
 const APP_HEADERS = {
-  "user-agent": "BenfeiAnime (https://benfeitech.com)",
+  "user-agent": "VINTECH/1.0",
   accept: "application/json"
 };
 const TIMEOUT_MS = 20000;

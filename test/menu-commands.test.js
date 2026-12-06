@@ -8,24 +8,24 @@ import { loadCommands } from "../handlers/command-loader.js";
 import { buildMenu } from "../lib/menu.js";
 
 const expectedTitles = [
-  "🏠 ɢᴇɴᴇʀᴀʟ",
-  "🧠 ᴀɪ ᴄʜᴀᴛ",
-  "🎨 ᴀɪ ᴍᴇᴅɪᴀ",
-  "📰 ɴᴇᴡs ᴅᴇsᴋ",
-  "👥 ɢʀᴏᴜᴘ ᴛᴏᴏʟs",
-  "📥 ᴅᴏᴡɴʟᴏᴀᴅs",
-  "🎮 ғᴜɴ ɢᴀᴍᴇs",
-  "🎉 ғᴜɴ ᴍɪx",
-  "🌸 ᴀɴɪᴍᴇ ɪɴғᴏ",
-  "🖼 ᴀɴɪᴍᴇ ᴀʀᴛ",
+  "🏠 General",
+  "🧠 AI Chat",
+  "🎨 AI Media",
+  "📰 News Desk",
+  "👥 Group Tools",
+  "📥 Downloads",
+  "🎮 Fun Games",
+  "🎉 Fun Mix",
+  "🌸 Anime Info",
+  "🖼 Anime Art",
   "🎞 ᴀɴɪᴍᴇ ɢɪғs",
   "💞 ᴀɴɪᴍᴇ ʀᴇᴀᴄᴛɪᴏɴs",
   "⚡ ᴀɴɪᴍᴇ ᴍᴏᴠᴇs",
-  "🖼 ᴄᴀɴᴠᴀs ᴛᴏᴏʟs",
-  "🛠️ ᴍᴇᴅɪᴀ ᴛᴏᴏʟs",
-  "🔒 ᴄʜᴀᴛ ᴘʀɪᴠᴀᴄʏ",
-  "📱 sᴛᴀᴛᴜs ᴛᴏᴏʟs",
-  "👑 ᴏᴡɴᴇʀ ᴛᴏᴏʟs"
+  "🖼 Canvas Tools",
+  "🛠️ Media Tools",
+  "🔒 Chat Privacy",
+  "📱 Status Tools",
+  "👑 Owner Tools"
 ];
 
 test("all selected public commands are loaded without collisions", async () => {
@@ -102,36 +102,16 @@ test("all 18 section titles appear in the reference order with no Channel sectio
   }
 });
 
-test("uses the official FEI XMD artwork, pairing portal, newsletter identity and single owner", () => {
-  assert.equal(config.name, "FEI XMD");
-  assert.equal(config.ownerName, "Benfei Tech");
-  assert.equal(config.ownerNumber, "2349060715145");
-  assert.deepEqual(Array.from(config.ownerNumbers), ["2349060715145"]);
+test("uses VINTECH configuration and single personal owner", () => {
+  assert.equal(config.name, "VINTECH");
+  assert.equal(config.ownerName, "VINTECH");
+  assert.equal(config.ownerNumber, "254729780404");
+  assert.deepEqual(Array.from(config.ownerNumbers), ["254729780404"]);
   assert.equal(config.ownerNumbers.length, 1);
-  assert.equal(config.channel.name, "𝐁𝐄𝐍𝐅𝐄𝐈 𝐓𝐄𝐂𝐇 ™");
-  assert.equal(config.channel.jid, "120363430518511561@newsletter");
-  assert.equal(config.imageUrl, "https://res.cloudinary.com/dqqyvozdw/image/upload/v1792848652/arbeimjfqkkfpn9zvfhf.png");
-  assert.equal(config.botUrl, "https://fei-xmd.benfeilab.com");
-});
-
-test("the menu sends official artwork and still includes the complete text menu", async () => {
-  const { commands } = await loadCommands(path.resolve("commands"));
-  const menuCommand = commands.find(command => command.name === "menu");
-  const sent = [];
-  const ctx = {
-    config,
-    theme,
-    commands,
-    send: async payload => sent.push({ type: "media", payload }),
-    reply: async payload => sent.push({ type: "text", payload })
-  };
-
-  await menuCommand.run(ctx);
-  assert.equal(sent[0].type, "media");
-  assert.equal(sent[0].payload.image.url, config.imageUrl);
-  assert.ok(sent[0].payload.caption.includes(config.botUrl));
-  assert.equal(sent[1].type, "text");
-  assert.ok(sent[1].payload.includes("🏠 ɢᴇɴᴇʀᴀʟ"));
-  assert.ok(sent[1].payload.includes("👑 ᴏᴡɴᴇʀ ᴛᴏᴏʟs"));
-  assert.equal(sent[1].payload.includes("📢 ᴄʜᴀɴɴᴇʟ"), false);
+  assert.equal(config.ownerEmail, "vookevin255@gmail.com");
+  assert.equal(config.country, "Kenya");
+  assert.equal(config.timezone, "Africa/Nairobi");
+  assert.equal(config.language, "English");
+  assert.equal(config.botUrl, "");
+  assert.equal(config.imageUrl, "");
 });

@@ -101,5 +101,5 @@ test("view-once recovery caption keeps the supplied original caption and project
   });
   assert.match(caption, /Media extracted from view-once successfully/);
   assert.match(caption, /A saved moment/);
-  assert.match(caption, /ᴘᴏᴡᴇʀᴇᴅ ʙʏ ʙᴇɴꜰᴇɪ ᴛᴇᴄʜ/);
+  assert.match(caption, /\*VINTECH\*/);
 });

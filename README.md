@@ -1,44 +1,31 @@
-# FEI XMD — Free WhatsApp Bot by Benfei Tech
+# VINTECH — Personalized WhatsApp Bot
 
-[![Validate FEI XMD](https://github.com/Benfeitech/FEI-XMD/actions/workflows/validate.yml/badge.svg?branch=main)](https://github.com/Benfeitech/FEI-XMD/actions/workflows/validate.yml)
+[![VINTECH](https://img.shields.io/badge/VINTECH-WhatsApp_Bot-25D366?logo=whatsapp&logoColor=white)](./)
 [![Node.js](https://img.shields.io/badge/Node.js-20%2B-339933?logo=node.js&logoColor=white)](https://nodejs.org/)
 [![Baileys](https://img.shields.io/badge/WhatsApp-Baileys-25D366?logo=whatsapp&logoColor=white)](https://github.com/WhiskeySockets/Baileys)
 
 <p align="center">
-  <a href="https://github.com/Benfeitech/FEI-XMD">
-    <img src="https://img.shields.io/badge/⭐_Star_this_repo-top_right_corner-f1c40f?style=for-the-badge&logo=github&logoColor=white" alt="Star FEI XMD on GitHub">
-  </a>
-  <a href="https://github.com/Benfeitech/FEI-XMD/fork">
-    <img src="https://img.shields.io/badge/Fork-Project-2ea44f?style=for-the-badge&logo=github&logoColor=white" alt="Fork FEI XMD on GitHub">
-  </a>
 </p>
 
-<p align="center"><i>Like FEI XMD? Tap the ⭐ <b>Star</b> button at the top of this page to support the project.</i></p>
+<p align="center"><i>Personalized VINTECH WhatsApp automation bot.</i></p>
 
-<p align="center">
-  <a href="https://fei-xmd.benfeilab.com">
-    <img src="https://res.cloudinary.com/dqqyvozdw/image/upload/v1792848652/arbeimjfqkkfpn9zvfhf.png" alt="FEI XMD WhatsApp bot by Benfei Tech" width="720">
-  </a>
-</p>
+**VINTECH** is a modular WhatsApp bot configured for VINTECH in Kenya. It includes AI chat, AI media, downloads, news, games, anime tools, group utilities and status automation. Start with the local terminal pairing flow described below.
 
-**FEI XMD** is a free, modular WhatsApp bot developed and powered by **Benfei Tech**. It brings AI chat, AI media generation, social-media downloads, group tools, news, games, anime information and other everyday utilities into WhatsApp. Pair a WhatsApp account through the [official FEI XMD pairing website](https://fei-xmd.benfeilab.com), or explore and run the bot from this public GitHub source repository.
-
-The official product identity is **FEI XMD WhatsApp Bot | Official Pairing by Benfei Tech**. This repository contains the main FEI XMD bot source code. The pairing portal is a separate web application.
-
-## FEI XMD — official project information
+## VINTECH — personal project information
 
 | Project detail | Official information |
 | --- | --- |
-| Product name | FEI XMD |
-| Full product description | Free WhatsApp bot developed and powered by Benfei Tech |
-| Developer and publisher | [Benfei Tech](https://benfeitech.com) |
-| Official pairing website | [https://fei-xmd.benfeilab.com](https://fei-xmd.benfeilab.com) |
-| Main bot source code | [github.com/Benfeitech/FEI-XMD](https://github.com/Benfeitech/FEI-XMD) |
-| WhatsApp Channel | [𝐁𝐄𝐍𝐅𝐄𝐈 𝐓𝐄𝐂𝐇 ™](https://whatsapp.com/channel/0029VbCwtVY65yDBVR9uhJ02) |
-| YouTube | [@benfeitech](https://www.youtube.com/@benfeitech) |
-| Telegram | [t.me/benfeitech](https://t.me/benfeitech) |
-| Support | [WhatsApp Benfei Tech](https://wa.me/2349060715145) |
-| Bot artwork | [Official FEI XMD image](https://res.cloudinary.com/dqqyvozdw/image/upload/v1792848652/arbeimjfqkkfpn9zvfhf.png) |
+| Product name | VINTECH |
+| Full product description | Personalized WhatsApp bot for VINTECH in Kenya |
+| Developer and publisher | VINTECH |
+| Official pairing website | Configure in BOT_URL |
+| Main bot source code | Local workspace |
+| WhatsApp Channel | `120363410288357345@newsletter` |
+| YouTube | Not configured |
+| Telegram | Not configured |
+| Support | [+254729780404](https://wa.me/254729780404) |
+| Owner email | vookevin255@gmail.com |
+| Bot artwork | Not configured |
 
 ## What can FEI XMD do?
 
@@ -49,7 +36,7 @@ FEI XMD groups its **202 public commands into 18 menu sections**. The command me
 - **News Desk:** retrieve current headlines from configured Nigerian and international news feeds.
 - **Group Tools:** view group information, manage group settings, create or reset invite links, tag members, add/remove/promote/demote participants, leave a group, opt into antilink enforcement and manage member warnings.
 - **Downloads:** request supported public media from services such as Facebook, Instagram, TikTok, X/Twitter and YouTube.
-- **Fun Games and Fun Mix:** use a calculator, polls, trivia, riddles, random choices, jokes, facts, animal images and conversation starters.
+- **Fun Games and Fun Mix:** use a calculator, polls, trivia, riddle, random choices, jokes, facts, animal images and conversation starters.
 - **Anime tools:** search anime, manga, characters, studios, rankings, schedules, recommendations and public anime art or reaction GIFs.
 - **Canvas and Media Tools:** create quote artwork and look up a song's artist with a short lyrics excerpt and a source link.
 - **Status Tools:** draft ordinary WhatsApp statuses, post group statuses in the active group or from a private chat, and explicitly enable status auto-view or emoji reactions with owner-only controls.
@@ -78,24 +65,7 @@ FEI XMD groups its **202 public commands into 18 menu sections**. The command me
 | Status Tools | statusdraft, statusideas, gcstatus, gcstatusdm, autostatus, autoview, statusreact, statusreactmode, statusreactkeys |
 | Owner Tools | runtime |
 
-The Channel menu section is intentionally not included. The bot configuration retains the official Benfei Tech newsletter name and newsletter JID as branding metadata only; this public command set does not add a Channel menu, channel-management commands or automatic channel-following features.
-
-## Official FEI XMD pairing website
-
-Use the official [FEI XMD pairing portal](https://fei-xmd.benfeilab.com) for browser-based pairing, or pair directly from the interactive terminal when running this repository locally. The terminal flow asks for your WhatsApp number and prints a one-time pairing code; you do not need to edit source code or manually create an authentication file.
-
-**Interactive terminal pairing**
-
-1. Install dependencies and start the bot with `npm start` (or `npm run local`).
-2. If no saved session exists, the terminal prompts you to enter your WhatsApp number with country code.
-3. Enter digits only, including the country code (for example, `2348012345678`). The prompt validates the number and lets you retry if it is invalid. Enter `Q` to cancel.
-4. Copy the pairing code printed in the terminal.
-5. On your phone, open **WhatsApp → Settings → Linked devices → Link a device → Link with phone number instead**.
-6. Enter the code shown in the terminal. Keep the terminal process running while FEI XMD connects.
-
-For unattended startup, set `PAIRING_NUMBER` in `.env`; this skips the interactive number prompt and requests a code for that number. Leave it empty to use the interactive terminal prompt. The pairing code is sensitive: do not share it or publish terminal screenshots containing it.
-
-The pairing website and the bot source code are separate project components: this repository contains the main WhatsApp bot, while the official portal provides the web-based pairing experience.
+The Channel menu section is intentionally not included. Newsletter JID: `120363410288357345@newsletter`.
 
 ## Installation and local development
 
@@ -108,9 +78,8 @@ The pairing website and the bot source code are separate project components: thi
 ### Install
 
 ~~~bash
-git clone https://github.com/Benfeitech/FEI-XMD.git
-cd FEI-XMD
-npm install
+git clone <your-repository-url>
+cd VINTECH
 ~~~
 
 Copy the example environment file and review the defaults.
@@ -139,7 +108,7 @@ You can also use:
 npm run local
 ~~~
 
-The default owner is **Benfei Tech**, with one configured owner number: **2349060715145**. The OWNER_NUMBER environment variable can override this value for a private deployment. Do not add a second owner number to this public configuration.
+The default owner is **VINTECH**, with one configured owner number: **254729780404**. Set `OWNER_NUMBER` only when intentionally changing the owner account.
 
 ### Choose any command prefix
 
@@ -161,16 +130,23 @@ After changing the prefix, restart FEI XMD. With `PREFIX=fei`, for example, use 
 
 | Variable | Purpose | Default |
 | --- | --- | --- |
-| BOT_NAME | WhatsApp bot display name | FEI XMD |
+| BOT_NAME | WhatsApp bot display name | VINTECH |
 | BOT_VERSION | Displayed bot version | 1.0.0 |
 | PREFIX | Any non-empty command prefix; supports symbols, words and multi-character strings | . |
-| OWNER_NAME | Configured owner/developer name | Benfei Tech |
-| OWNER_NUMBER | The single owner WhatsApp number, digits only | 2349060715145 |
+| OWNER_NAME | Configured owner/developer name | VINTECH |
+| OWNER_NUMBER | Single owner WhatsApp number, international digits | 254729780404 |
+| OWNER_EMAIL | Owner contact email | vookevin255@gmail.com |
+| COUNTRY | Owner country | Kenya |
+| COUNTRY_CODE | International dialing code | +254 |
+| TIMEZONE | IANA timezone | Africa/Nairobi |
+| LANGUAGE | Preferred language | English |
 | BOT_URL | Official pairing website shown with the menu artwork | https://fei-xmd.benfeilab.com |
 | BOT_IMAGE_URL | FEI XMD menu artwork | Official Cloudinary image |
 | FEI_SESSION_DIR | Local WhatsApp authentication directory | ./auth_info_baileys |
 | FEI_DATA_DIR | Local writable data directory | ./data |
 | DATABASE_URL | Optional PostgreSQL connection for future database-backed features | Empty |
+| CHANNEL_NAME | Optional WhatsApp channel display name | Empty |
+| CHANNEL_JID | WhatsApp newsletter JID | 120363410288357345@newsletter |
 
 Never commit a real .env file, WhatsApp authentication files, session credentials, database URLs or provider API keys.
 
@@ -210,38 +186,39 @@ External providers can change their APIs, apply rate limits or become temporaril
 
 ## Frequently asked questions
 
-### What is FEI XMD?
+### What is VINTECH?
 
-FEI XMD is a free, modular WhatsApp bot developed and powered by Benfei Tech. It provides AI chat and media tools, downloads, news, group utilities, games, anime features and other commands inside WhatsApp.
+VINTECH is a modular WhatsApp bot personalized for VINTECH in Kenya. It provides AI chat and media tools, downloads, news, group utilities, games, anime features and status tools inside WhatsApp.
 
-### Where is the official FEI XMD pairing website?
+### Where is the VINTECH pairing portal?
 
-The official pairing portal is [https://fei-xmd.benfeilab.com](https://fei-xmd.benfeilab.com).
+Use `npm start` or `npm run local` for terminal pairing. Set `BOT_URL` only when you provide a personal pairing website.
 
-### Where can I find the FEI XMD source code?
+### Where can I find the VINTECH source code?
 
-The canonical main bot source repository is [https://github.com/Benfeitech/FEI-XMD](https://github.com/Benfeitech/FEI-XMD).
+The source code is in the local VINTECH workspace. Set an approved repository URL if you publish a fork.
 
-### Who develops FEI XMD?
+### Who develops VINTECH?
 
-FEI XMD is developed and powered by [Benfei Tech](https://benfeitech.com).
+VINTECH is developed and maintained by VINTECH.
 
 ### Does the public FEI XMD bot include a Channel menu?
 
-No. The Channel menu section and channel-management commands are intentionally excluded from this public command set. The official Benfei Tech newsletter identity remains in the bot configuration as project branding metadata.
+No. Channel management is intentionally excluded. The configured newsletter JID is `120363410288357345@newsletter`.
 
-## Official links
+## Personal links
 
-- **Pair FEI XMD:** https://fei-xmd.benfeilab.com
-- **Main FEI XMD source code:** https://github.com/Benfeitech/FEI-XMD
-- **Benfei Tech:** https://benfeitech.com
-- **WhatsApp newsletter:** https://whatsapp.com/channel/0029VbCwtVY65yDBVR9uhJ02
-- **YouTube:** https://www.youtube.com/@benfeitech
-- **Telegram:** https://t.me/benfeitech
-- **WhatsApp support:** https://wa.me/2349060715145
+- **Owner:** VINTECH
+- **WhatsApp:** https://wa.me/254729780404
+- **Email:** vookevin255@gmail.com
+- **Country:** Kenya
+- **Timezone:** Africa/Nairobi
+- **WhatsApp newsletter JID:** `120363410288357345@newsletter`
 
 ---
 
-**FEI XMD — WhatsApp automation by Benfei Tech.**
+**VINTECH — WhatsApp automation for VINTECH.**
 
 ⚡ *ᴘᴏᴡᴇʀᴇᴅ ʙʏ ʙᴇɴꜰᴇɪ ᴛᴇᴄʜ*
+
+The configured owner is **VINTECH**. Owner number: **+254 729 780 404**. Owner email: **vookevin255@gmail.com**. Country: **Kenya**. Timezone: **Africa/Nairobi**. Language: **English**.

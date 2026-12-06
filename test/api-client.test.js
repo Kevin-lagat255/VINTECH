@@ -16,11 +16,11 @@ test("extracts text from common AI response shapes", () => {
   assert.equal(extractApiText({ result: "done" }), "done");
 });
 
-test("formats WhatsApp output and appends the Benfei Tech footer", () => {
+test("formats WhatsApp output and appends the VINTECH footer", () => {
   const boxed = unicodeBox("AI RESULT", "A useful answer.", { footer: false });
   assert.ok(boxed.includes("AI RESULT"));
   assert.ok(boxed.includes("A useful answer."));
-  assert.ok(withPoweredFooter(boxed).includes("ᴘᴏᴡᴇʀᴇᴅ ʙʏ ʙᴇɴꜰᴇɪ ᴛᴇᴄʜ"));
+  assert.ok(withPoweredFooter(boxed).includes("⚡ *VINTECH*"));
 });
 
 test("validates HTTPS download URLs and blocks unsafe protocols", () => {

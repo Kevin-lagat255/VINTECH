@@ -1,5 +1,5 @@
 export default Object.freeze({
-  botTitle: "🤖 ꜰᴇɪ xᴍᴅ ʙᴏᴛ",
+  botTitle: "🤖 VINTECH BOT",
   menu: {
     top: "╭━━〔 ",
     titleEnd: " 〕━━┈⊷",
@@ -9,33 +9,20 @@ export default Object.freeze({
     bottom: "╰━━━━━━━━━━━━┈⊷"
   },
   sections: [
-    { key: "General", title: "🏠 ɢᴇɴᴇʀᴀʟ", categories: ["General"] },
-    { key: "AI & Chat", title: "🧠 ᴀɪ ᴄʜᴀᴛ", categories: ["AI & Chat"] },
-    { key: "AI Media", title: "🎨 ᴀɪ ᴍᴇᴅɪᴀ", categories: ["AI Media"] },
-    { key: "News Desk", title: "📰 ɴᴇᴡs ᴅᴇsᴋ", categories: ["News"] },
-    { key: "Group Tools", title: "👥 ɢʀᴏᴜᴘ ᴛᴏᴏʟs", categories: ["Group"] },
-    { key: "Downloads", title: "📥 ᴅᴏᴡɴʟᴏᴀᴅs", categories: ["Downloads"] },
+    { key: "General", title: "🏠 General", categories: ["General"] },
+    { key: "AI & Chat", title: "🧠 AI Chat", categories: ["AI & Chat"] },
+    { key: "AI Media", title: "🎨 AI Media", categories: ["AI Media"] },
+    { key: "News Desk", title: "📰 News Desk", categories: ["News"] },
+    { key: "Group Tools", title: "👥 Group Tools", categories: ["Group"] },
+    { key: "Downloads", title: "📥 Downloads", categories: ["Downloads"] },
     {
       key: "Fun Games",
-      title: "🎮 ғᴜɴ ɢᴀᴍᴇs",
+      title: "🎮 Fun Games",
       commandNames: ["calc", "poll", "coinflip", "dice", "8ball", "choose", "trivia", "riddle", "activity", "pokemon"]
     },
-    {
-      key: "Fun Mix",
-      title: "🎉 ғᴜɴ ᴍɪx",
-      categories: ["Fun"],
-      excludeNames: ["pokemon"]
-    },
-    {
-      key: "Anime Info",
-      title: "🌸 ᴀɴɪᴍᴇ ɪɴғᴏ",
-      categories: ["Anime Info", "Anime Rankings"]
-    },
-    {
-      key: "Anime Art",
-      title: "🖼 ᴀɴɪᴍᴇ ᴀʀᴛ",
-      categories: ["Anime Random", "Anime Tools", "Anime Images"]
-    },
+    { key: "Fun Mix", title: "🎉 Fun Mix", categories: ["Fun"], excludeNames: ["pokemon"] },
+    { key: "Anime Info", title: "🌸 Anime Info", categories: ["Anime Info", "Anime Rankings"] },
+    { key: "Anime Art", title: "🖼 Anime Art", categories: ["Anime Random", "Anime Tools", "Anime Images"] },
     {
       key: "Anime GIFs",
       title: "🎞 ᴀɴɪᴍᴇ ɢɪғs",
@@ -51,10 +38,10 @@ export default Object.freeze({
       title: "⚡ ᴀɴɪᴍᴇ ᴍᴏᴠᴇs",
       commandNames: ["shocked","shrug","sip","sleep","smile","smug","spin","stare","teehee","think","thumbsup","tickle","wag","wave","wink","yawn","yeet"]
     },
-    { key: "Canvas Tools", title: "🖼 ᴄᴀɴᴠᴀs ᴛᴏᴏʟs", categories: ["Canvas"] },
-    { key: "Media Tools", title: "🛠️ ᴍᴇᴅɪᴀ ᴛᴏᴏʟs", categories: ["Media & Tools"] },
-    { key: "Chat Privacy", title: "🔒 ᴄʜᴀᴛ ᴘʀɪᴠᴀᴄʏ", categories: ["Chat & Privacy"] },
-    { key: "Status Tools", title: "📱 sᴛᴀᴛᴜs ᴛᴏᴏʟs", categories: ["Status"] },
-    { key: "Owner Tools", title: "👑 ᴏᴡɴᴇʀ ᴛᴏᴏʟs", categories: ["Owner"] }
+    { key: "Canvas Tools", title: "🖼 Canvas Tools", categories: ["Canvas"] },
+    { key: "Media Tools", title: "🛠️ Media Tools", categories: ["Media & Tools"] },
+    { key: "Chat Privacy", title: "🔒 Chat Privacy", categories: ["Chat & Privacy"] },
+    { key: "Status Tools", title: "📱 Status Tools", categories: ["Status"] },
+    { key: "Owner Tools", title: "👑 Owner Tools", categories: ["Owner"] }
   ]
 });
